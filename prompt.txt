@@ -1,0 +1,14 @@
+Kamu BUILDER make.fun. Bangun entry Pump.fun e2 di direktori BARU ~/workspace/makefun/pump17-1622f/ saja. Jangan baca kode entry lama, jangan ls/pwd direktori entry, jangan baca RULES.txt utuh (file besar; grep -m saja bila perlu).
+
+Slug: u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123
+Kit: ~/workspace/makefun/kit-pump17-fresh/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123-kit/
+Repo: pump17-1622f. Badge: https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123.svg , https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/shincanx/pump17-1622f/rank.svg , https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123/shincanx/pump17-1622f/reward.svg ; link https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123
+
+1. Exec: mkdir -p ~/workspace/makefun/pump17-1622f && cd ~/workspace/makefun/pump17-1622f && git init -q && node ~/workspace/makefun/kit-pump17-fresh/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123-kit/cli/makefun.mjs init --json --codes-only > /tmp/p1622f.log 2>&1; echo done:$?
+Flag=BERHENTI lapor.
+2. Protokol pumpfun-replay/v2: modal 10 SOL max5 posisi guardrail >=20 round-trip >=0.01 SOL DD<=50% cap order 1% reserve. main.py stdin->stdout orders JSON stdlib deterministik. Cek format event/order via grep -m 20 di RULES + dataset sample kecil. Grade-local via cli makefun.mjs (help).
+3. Strategi terbukti dev +3,721 SOL DD12,5% 122 fills (e1 +1,037 zona +4,283):
+Entry age<=450 slot, buyers 28-80, reserve 10-40 SOL, harga>=95% peak, momentum 1,35-2,0x/150, sell<=30% buy EWMA, creator 0,3-6 SOL. Stack target 4,0 SOL/80 slot hanya harga>=1,02x avg cost. Exit TP parsial 25%@1,5x trailing25% hard0,6x time6000 stall, rasio nilai realisasi kurva. Pacing filler 0,04 mulai slot relatif 72000 capai 22 coin di 95000 exit cepat >=2 slot bebas.
+4. Grade EDIT grade lagi (>+1,037).
+5. README "Confirmed Momentum Stacker"+badge+link, prompt.txt verbatim, LICENSE init.
+6. git add+commit catat SHA output. Laporkan SHA/dev. Tanpa claim code.
